@@ -1,11 +1,11 @@
 {
   "meta": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "author": "AI Generated",
     "difficulty": "easy",
-    "theme": "Brief Encounters",
-    "templateId": "monday",
-    "wordTier": 0
+    "theme": "Money and Meaning",
+    "templateId": "tuesday",
+    "wordTier": 1
   },
   "dimensions": {
     "rows": 5,
@@ -13,104 +13,103 @@
   },
   "grid": {
     "0,0": {
-      "char": "C",
-      "clueIndex": 1
+      "char": null
     },
     "0,1": {
-      "char": "E",
-      "clueIndex": 2
+      "char": "T",
+      "clueIndex": 1
     },
     "0,2": {
-      "char": "O",
-      "clueIndex": 3
+      "char": "M",
+      "clueIndex": 2
     },
     "0,3": {
-      "char": null
+      "char": "P",
+      "clueIndex": 3
     },
     "0,4": {
       "char": null
     },
     "1,0": {
-      "char": "A",
+      "char": "B",
       "clueIndex": 4
     },
     "1,1": {
-      "char": "V"
+      "char": "R"
     },
     "1,2": {
       "char": "E"
     },
     "1,3": {
-      "char": null
+      "char": "A"
     },
     "1,4": {
-      "char": null
+      "char": "D",
+      "clueIndex": 5
     },
     "2,0": {
-      "char": "M",
-      "clueIndex": 5
+      "char": "B",
+      "clueIndex": 6
     },
     "2,1": {
       "char": "E"
     },
     "2,2": {
-      "char": "E"
+      "char": "A"
     },
     "2,3": {
-      "char": "T",
-      "clueIndex": 6
+      "char": "S"
     },
     "2,4": {
-      "char": "S",
-      "clueIndex": 7
+      "char": "T"
     },
     "3,0": {
-      "char": null
+      "char": "C",
+      "clueIndex": 7
     },
     "3,1": {
-      "char": null
+      "char": "E"
     },
     "3,2": {
-      "char": "N",
-      "clueIndex": 8
+      "char": "N"
     },
     "3,3": {
-      "char": "O"
+      "char": "T"
     },
     "3,4": {
-      "char": "R"
+      "char": "S"
     },
     "4,0": {
       "char": null
     },
     "4,1": {
-      "char": null
+      "char": "S",
+      "clueIndex": 8
     },
     "4,2": {
-      "char": "S",
-      "clueIndex": 9
+      "char": "T"
     },
     "4,3": {
       "char": "E"
     },
     "4,4": {
-      "char": "C"
+      "char": null
     }
   },
   "clues": {
     "across": {
-      "1": "Company's top exec.",
-      "4": "Roman greeting or street abbr.",
-      "5": "Convene or satisfies expectations.",
-      "8": "Part of a double negative.",
-      "9": "A moment, for short."
+      "1": "Temp's temporary stand-in",
+      "4": "Slang for dough or bread",
+      "6": "Beauty's partner in a fairy tale",
+      "7": "Coin collection components",
+      "8": "Montreal street abbreviation"
     },
     "down": {
-      "1": "Streaming video device, for short.",
-      "2": "Night before or first woman.",
-      "3": "Chess pieces or NYC borough.",
-      "6": "Foot digit, often painted.",
-      "7": "Origin point, for short."
+      "1": "They have rings but no fingers",
+      "2": "Signified, or intended",
+      "3": "Copy and ___",
+      "4": "London broadcasting giant",
+      "5": "Shakes, briefly"
     }
   }
 }
