@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "author": "AI Generated",
     "difficulty": "easy",
-    "theme": "Real Estate Realities",
+    "theme": "Global Geography & Foreign Articles",
     "templateId": "monday",
     "wordTier": 0
   },
@@ -13,11 +13,11 @@
   },
   "grid": {
     "0,0": {
-      "char": "I",
+      "char": "L",
       "clueIndex": 1
     },
     "0,1": {
-      "char": "T",
+      "char": "E",
       "clueIndex": 2
     },
     "0,2": {
@@ -31,11 +31,11 @@
       "char": null
     },
     "1,0": {
-      "char": "L",
+      "char": "O",
       "clueIndex": 4
     },
     "1,1": {
-      "char": "O"
+      "char": "U"
     },
     "1,2": {
       "char": "T"
@@ -47,21 +47,21 @@
       "char": null
     },
     "2,0": {
-      "char": "L",
+      "char": "S",
       "clueIndex": 5
     },
     "2,1": {
-      "char": "E"
+      "char": "R"
     },
     "2,2": {
       "char": "A"
     },
     "2,3": {
-      "char": "S",
+      "char": "T",
       "clueIndex": 6
     },
     "2,4": {
-      "char": "E",
+      "char": "S",
       "clueIndex": 7
     },
     "3,0": {
@@ -78,7 +78,7 @@
       "char": "I"
     },
     "3,4": {
-      "char": "P"
+      "char": "E"
     },
     "4,0": {
       "char": null
@@ -91,7 +91,7 @@
       "clueIndex": 9
     },
     "4,3": {
-      "char": "R"
+      "char": "P"
     },
     "4,4": {
       "char": "A"
@@ -99,18 +99,18 @@
   },
   "clues": {
     "across": {
-      "1": "Possessive pronoun for a neuter noun",
-      "4": "Parcel of property",
-      "5": "Rental agreement for a flat",
-      "8": "Gratuity for the mover",
-      "9": "Historic chapter of time"
+      "1": "French plural article",
+      "4": "Not even in the running",
+      "5": "Stars, backward in the night sky",
+      "8": "Deadlock in a close match",
+      "9": "Smog-fighting government org."
     },
     "down": {
-      "1": "Unfeeling, like a bad business move",
-      "2": "Digit found in a tight shoe",
-      "3": "New York or real estate",
-      "6": "Respectful title for a landlord",
-      "7": "Green-conscious government org."
+      "1": "Los Angeles initialism",
+      "2": "Continent's currency, briefly",
+      "3": "Washington or Oregon, e.g.",
+      "6": "Gratuity for good service",
+      "7": "Saltwater expanse"
     }
   }
 }
