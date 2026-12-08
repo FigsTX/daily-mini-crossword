@@ -1,11 +1,11 @@
 {
   "meta": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "author": "AI Generated",
     "difficulty": "easy",
-    "theme": "Corporate Office Tech & Street Map",
-    "templateId": "monday",
-    "wordTier": 0
+    "theme": "Current Events & Media",
+    "templateId": "tuesday",
+    "wordTier": 1
   },
   "dimensions": {
     "rows": 5,
@@ -13,19 +13,19 @@
   },
   "grid": {
     "0,0": {
-      "char": "C",
-      "clueIndex": 1
+      "char": null
     },
     "0,1": {
-      "char": "E",
-      "clueIndex": 2
+      "char": "O",
+      "clueIndex": 1
     },
     "0,2": {
-      "char": "O",
-      "clueIndex": 3
+      "char": "F",
+      "clueIndex": 2
     },
     "0,3": {
-      "char": null
+      "char": "F",
+      "clueIndex": 3
     },
     "0,4": {
       "char": null
@@ -35,47 +35,46 @@
       "clueIndex": 4
     },
     "1,1": {
-      "char": "V"
+      "char": "T"
     },
     "1,2": {
-      "char": "E"
+      "char": "L"
     },
     "1,3": {
-      "char": null
+      "char": "A"
     },
     "1,4": {
-      "char": null
-    },
-    "2,0": {
-      "char": "M",
+      "char": "S",
       "clueIndex": 5
     },
-    "2,1": {
-      "char": "E"
-    },
-    "2,2": {
-      "char": "E"
-    },
-    "2,3": {
-      "char": "T",
+    "2,0": {
+      "char": "S",
       "clueIndex": 6
     },
+    "2,1": {
+      "char": "H"
+    },
+    "2,2": {
+      "char": "O"
+    },
+    "2,3": {
+      "char": "R"
+    },
     "2,4": {
-      "char": "S",
-      "clueIndex": 7
+      "char": "E"
     },
     "3,0": {
-      "char": null
+      "char": "N",
+      "clueIndex": 7
     },
     "3,1": {
-      "char": null
+      "char": "E"
     },
     "3,2": {
-      "char": "N",
-      "clueIndex": 8
+      "char": "W"
     },
     "3,3": {
-      "char": "O"
+      "char": "E"
     },
     "3,4": {
       "char": "R"
@@ -84,33 +83,33 @@
       "char": null
     },
     "4,1": {
-      "char": null
+      "char": "R",
+      "clueIndex": 8
     },
     "4,2": {
-      "char": "S",
-      "clueIndex": 9
+      "char": "S"
     },
     "4,3": {
-      "char": "E"
+      "char": "S"
     },
     "4,4": {
-      "char": "C"
+      "char": null
     }
   },
   "clues": {
     "across": {
-      "1": "Head honcho with a big corner office",
-      "4": "Madison or Park, for short",
-      "5": "Fulfills expectations or runs into",
-      "8": "Neither's partner in a negative",
-      "9": "Clock tick, briefly"
+      "1": "Disconnected, like a light switch",
+      "4": "Book with a world view",
+      "6": "Land beside the water",
+      "7": "Right out of the box",
+      "8": "Feed for podcast junkies"
     },
     "down": {
-      "1": "Streaming gadget on a computer",
-      "2": "Night before a big holiday",
-      "3": "Spenser's poetic queens",
-      "6": "Little piggie on the foot",
-      "7": "Origin point, in coding"
+      "1": "Alternative option",
+      "2": "What rivers and cash do",
+      "3": "Bus costs or menu options",
+      "4": "Network prefix for ASNs",
+      "5": "Match before the final"
     }
   }
 }
