@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "author": "AI Generated",
     "difficulty": "easy",
-    "theme": "Corporate Hierarchy & Street Abbreviations",
+    "theme": "Bureaucratic Alphabet Soup",
     "templateId": "monday",
     "wordTier": 0
   },
@@ -13,7 +13,7 @@
   },
   "grid": {
     "0,0": {
-      "char": "C",
+      "char": "P",
       "clueIndex": 1
     },
     "0,1": {
@@ -21,7 +21,7 @@
       "clueIndex": 2
     },
     "0,2": {
-      "char": "O",
+      "char": "T",
       "clueIndex": 3
     },
     "0,3": {
@@ -35,10 +35,10 @@
       "clueIndex": 4
     },
     "1,1": {
-      "char": "V"
+      "char": "P"
     },
     "1,2": {
-      "char": "E"
+      "char": "R"
     },
     "1,3": {
       "char": null
@@ -51,7 +51,7 @@
       "clueIndex": 5
     },
     "2,1": {
-      "char": "E"
+      "char": "A"
     },
     "2,2": {
       "char": "E"
@@ -71,14 +71,14 @@
       "char": null
     },
     "3,2": {
-      "char": "N",
+      "char": "E",
       "clueIndex": 8
     },
     "3,3": {
-      "char": "E"
+      "char": "U"
     },
     "3,4": {
-      "char": "C"
+      "char": "R"
     },
     "4,0": {
       "char": null
@@ -91,26 +91,26 @@
       "clueIndex": 9
     },
     "4,3": {
-      "char": "R"
+      "char": "E"
     },
     "4,4": {
-      "char": "I"
+      "char": "C"
     }
   },
   "clues": {
     "across": {
-      "1": "Corner office bigwig",
-      "4": "City street, briefly",
-      "5": "Required items",
-      "8": "Japan's computer giant",
-      "9": "___ Lanka"
+      "1": "Stroke a furry friend",
+      "4": "Springtime calendar pg.",
+      "5": "Spelled backward, it gets things done",
+      "8": "Continental coin holder, briefly",
+      "9": "Moment, in a jiffy"
     },
     "down": {
-      "1": "Put in a tin",
-      "2": "Garden pioneer",
-      "3": "Dutch queens, old-style",
-      "6": "German article",
-      "7": "Lab subject, for short"
+      "1": "Skillet for searing",
+      "2": "Green Washington watchdog org.",
+      "3": "Log cabin's former residents",
+      "6": "Library book's return timing",
+      "7": "Code origin, for short"
     }
   }
 }
