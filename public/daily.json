@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "author": "AI Generated",
     "difficulty": "easy",
-    "theme": "Corporate Ladder & Feline Friends",
+    "theme": "Coffee Break Gossip",
     "templateId": "monday",
     "wordTier": 0
   },
@@ -13,7 +13,7 @@
   },
   "grid": {
     "0,0": {
-      "char": "C",
+      "char": "T",
       "clueIndex": 1
     },
     "0,1": {
@@ -21,7 +21,7 @@
       "clueIndex": 2
     },
     "0,2": {
-      "char": "O",
+      "char": "L",
       "clueIndex": 3
     },
     "0,3": {
@@ -31,11 +31,11 @@
       "char": null
     },
     "1,0": {
-      "char": "A",
+      "char": "O",
       "clueIndex": 4
     },
     "1,1": {
-      "char": "R"
+      "char": "N"
     },
     "1,2": {
       "char": "E"
@@ -47,17 +47,17 @@
       "char": null
     },
     "2,0": {
-      "char": "T",
+      "char": "E",
       "clueIndex": 5
     },
     "2,1": {
-      "char": "A"
+      "char": "D"
     },
     "2,2": {
-      "char": "E"
+      "char": "A"
     },
     "2,3": {
-      "char": "N",
+      "char": "T",
       "clueIndex": 6
     },
     "2,4": {
@@ -71,11 +71,11 @@
       "char": null
     },
     "3,2": {
-      "char": "T",
+      "char": "S",
       "clueIndex": 8
     },
     "3,3": {
-      "char": "O"
+      "char": "E"
     },
     "3,4": {
       "char": "E"
@@ -87,30 +87,30 @@
       "char": null
     },
     "4,2": {
-      "char": "S",
+      "char": "E",
       "clueIndex": 9
     },
     "4,3": {
-      "char": "R"
+      "char": "A"
     },
     "4,4": {
-      "char": "C"
+      "char": "T"
     }
   },
   "clues": {
     "across": {
-      "1": "Head honcho at the top of the org chart",
-      "4": "Exist in the plural",
-      "5": "Inverse of neats, briefly",
-      "8": "Little piggy's footwear neighbor",
-      "9": "Origin point for computer code"
+      "1": "Aviv starter",
+      "4": "Lonely integer",
+      "5": "Digital calendars, briefly",
+      "8": "Catch a glimpse of",
+      "9": "Consume a sandwich"
     },
     "down": {
-      "1": "Purring boss of the household",
-      "2": "Historic stretch of time",
-      "3": "Avian poets, in old verse",
-      "6": "Neither's partner in denial",
-      "7": "Tick-tock fraction of a minute"
+      "1": "Foot digit",
+      "2": "Final destination",
+      "3": "Apartment rental contract",
+      "6": "Warm cup with a bag",
+      "7": "Collection of matching items"
     }
   }
 }
