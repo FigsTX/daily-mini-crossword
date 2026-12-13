@@ -1,11 +1,11 @@
 {
   "meta": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "author": "AI Generated",
     "difficulty": "easy",
-    "theme": "Coffee Break Gossip",
-    "templateId": "monday",
-    "wordTier": 0
+    "theme": "Map & Navigation Mix-up",
+    "templateId": "sunday",
+    "wordTier": 1
   },
   "dimensions": {
     "rows": 5,
@@ -13,104 +13,103 @@
   },
   "grid": {
     "0,0": {
-      "char": "T",
-      "clueIndex": 1
+      "char": null
     },
     "0,1": {
-      "char": "E",
-      "clueIndex": 2
+      "char": "O",
+      "clueIndex": 1
     },
     "0,2": {
-      "char": "L",
-      "clueIndex": 3
+      "char": "F",
+      "clueIndex": 2
     },
     "0,3": {
-      "char": null
+      "char": "F",
+      "clueIndex": 3
     },
     "0,4": {
       "char": null
     },
     "1,0": {
-      "char": "O",
+      "char": "A",
       "clueIndex": 4
     },
     "1,1": {
-      "char": "N"
+      "char": "T"
     },
     "1,2": {
-      "char": "E"
+      "char": "L"
     },
     "1,3": {
-      "char": null
-    },
-    "1,4": {
-      "char": null
-    },
-    "2,0": {
-      "char": "E",
-      "clueIndex": 5
-    },
-    "2,1": {
-      "char": "D"
-    },
-    "2,2": {
       "char": "A"
     },
-    "2,3": {
-      "char": "T",
+    "1,4": {
+      "char": "S",
+      "clueIndex": 5
+    },
+    "2,0": {
+      "char": "S",
       "clueIndex": 6
     },
+    "2,1": {
+      "char": "H"
+    },
+    "2,2": {
+      "char": "O"
+    },
+    "2,3": {
+      "char": "R"
+    },
     "2,4": {
-      "char": "S",
-      "clueIndex": 7
+      "char": "T"
     },
     "3,0": {
-      "char": null
+      "char": "N",
+      "clueIndex": 7
     },
     "3,1": {
-      "char": null
+      "char": "E"
     },
     "3,2": {
-      "char": "S",
-      "clueIndex": 8
+      "char": "W"
     },
     "3,3": {
       "char": "E"
     },
     "3,4": {
-      "char": "E"
+      "char": "R"
     },
     "4,0": {
       "char": null
     },
     "4,1": {
-      "char": null
+      "char": "R",
+      "clueIndex": 8
     },
     "4,2": {
-      "char": "E",
-      "clueIndex": 9
+      "char": "S"
     },
     "4,3": {
-      "char": "A"
+      "char": "S"
     },
     "4,4": {
-      "char": "T"
+      "char": null
     }
   },
   "clues": {
     "across": {
-      "1": "Aviv starter",
-      "4": "Lonely integer",
-      "5": "Digital calendars, briefly",
-      "8": "Catch a glimpse of",
-      "9": "Consume a sandwich"
+      "1": "Deactivated, as a light switch",
+      "4": "Book filled with colorful world views",
+      "6": "Lacking height or funds",
+      "7": "Fresh out of the box",
+      "8": "Feed reader staple, briefly"
     },
     "down": {
-      "1": "Foot digit",
-      "2": "Final destination",
-      "3": "Apartment rental contract",
-      "6": "Warm cup with a bag",
-      "7": "Collection of matching items"
+      "1": "Alternative choice",
+      "2": "Goes with the current",
+      "3": "Taxi costs or dinner menus",
+      "4": "Nitrogen compound (abbr.)",
+      "5": "String theory subject, for short"
     }
   }
 }
