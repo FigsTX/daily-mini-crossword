@@ -1,11 +1,11 @@
 {
   "meta": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "author": "AI Generated",
     "difficulty": "easy",
-    "theme": "Map & Navigation Mix-up",
-    "templateId": "sunday",
-    "wordTier": 1
+    "theme": "Nature Walk",
+    "templateId": "monday",
+    "wordTier": 0
   },
   "dimensions": {
     "rows": 5,
@@ -13,103 +13,104 @@
   },
   "grid": {
     "0,0": {
-      "char": null
-    },
-    "0,1": {
-      "char": "O",
+      "char": "E",
       "clueIndex": 1
     },
-    "0,2": {
-      "char": "F",
+    "0,1": {
+      "char": "A",
       "clueIndex": 2
     },
-    "0,3": {
-      "char": "F",
+    "0,2": {
+      "char": "T",
       "clueIndex": 3
+    },
+    "0,3": {
+      "char": null
     },
     "0,4": {
       "char": null
     },
     "1,0": {
-      "char": "A",
+      "char": "S",
       "clueIndex": 4
     },
     "1,1": {
-      "char": "T"
+      "char": "I"
     },
     "1,2": {
-      "char": "L"
+      "char": "R"
     },
     "1,3": {
-      "char": "A"
+      "char": null
     },
     "1,4": {
-      "char": "S",
-      "clueIndex": 5
+      "char": null
     },
     "2,0": {
-      "char": "S",
-      "clueIndex": 6
+      "char": "T",
+      "clueIndex": 5
     },
     "2,1": {
-      "char": "H"
+      "char": "R"
     },
     "2,2": {
-      "char": "O"
+      "char": "E"
     },
     "2,3": {
-      "char": "R"
+      "char": "A",
+      "clueIndex": 6
     },
     "2,4": {
-      "char": "T"
-    },
-    "3,0": {
-      "char": "N",
+      "char": "T",
       "clueIndex": 7
     },
+    "3,0": {
+      "char": null
+    },
     "3,1": {
-      "char": "E"
+      "char": null
     },
     "3,2": {
-      "char": "W"
+      "char": "E",
+      "clueIndex": 8
     },
     "3,3": {
-      "char": "E"
+      "char": "V"
     },
     "3,4": {
-      "char": "R"
+      "char": "E"
     },
     "4,0": {
       "char": null
     },
     "4,1": {
-      "char": "R",
-      "clueIndex": 8
+      "char": null
     },
     "4,2": {
-      "char": "S"
+      "char": "S",
+      "clueIndex": 9
     },
     "4,3": {
-      "char": "S"
+      "char": "E"
     },
     "4,4": {
-      "char": null
+      "char": "A"
     }
   },
   "clues": {
     "across": {
-      "1": "Deactivated, as a light switch",
-      "4": "Book filled with colorful world views",
-      "6": "Lacking height or funds",
-      "7": "Fresh out of the box",
-      "8": "Feed reader staple, briefly"
+      "1": "Put away groceries, perhaps",
+      "4": "Formal knightly address",
+      "5": "Ice cream parlor reward",
+      "8": "Garden pioneering figure",
+      "9": "Where waves make their home"
     },
     "down": {
-      "1": "Alternative choice",
-      "2": "Goes with the current",
-      "3": "Taxi costs or dinner menus",
-      "4": "Nitrogen compound (abbr.)",
-      "5": "String theory subject, for short"
+      "1": "Superlative suffix for cool",
+      "2": "What a deep breath brings in",
+      "3": "Silent forest standers",
+      "6": "City street, briefly",
+      "7": "Brisk afternoon brew"
     }
   }
 }
