@@ -1,11 +1,11 @@
 {
   "meta": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "author": "AI Generated",
     "difficulty": "easy",
-    "theme": "Night Out",
-    "templateId": "wednesday",
-    "wordTier": 1
+    "theme": "Daily Puzzle",
+    "templateId": "monday",
+    "wordTier": 0
   },
   "dimensions": {
     "rows": 5,
@@ -13,103 +13,104 @@
   },
   "grid": {
     "0,0": {
-      "char": null
-    },
-    "0,1": {
-      "char": "R",
+      "char": "G",
       "clueIndex": 1
     },
-    "0,2": {
-      "char": "E",
+    "0,1": {
+      "char": "A",
       "clueIndex": 2
     },
-    "0,3": {
-      "char": "A",
+    "0,2": {
+      "char": "S",
       "clueIndex": 3
     },
+    "0,3": {
+      "char": null
+    },
     "0,4": {
-      "char": "R",
-      "clueIndex": 4
+      "char": null
     },
     "1,0": {
-      "char": "B",
-      "clueIndex": 5
+      "char": "E",
+      "clueIndex": 4
     },
     "1,1": {
-      "char": "E"
+      "char": "V"
     },
     "1,2": {
-      "char": "L"
+      "char": "E"
     },
     "1,3": {
-      "char": "L"
+      "char": null
     },
     "1,4": {
-      "char": "E"
+      "char": null
     },
     "2,0": {
-      "char": "A",
-      "clueIndex": 6
+      "char": "T",
+      "clueIndex": 5
     },
     "2,1": {
-      "char": "S"
+      "char": "E"
     },
     "2,2": {
-      "char": "I"
+      "char": "E"
     },
     "2,3": {
-      "char": "A"
+      "char": "D",
+      "clueIndex": 6
     },
     "2,4": {
-      "char": "N"
-    },
-    "3,0": {
-      "char": "R",
+      "char": "S",
       "clueIndex": 7
     },
+    "3,0": {
+      "char": null
+    },
     "3,1": {
-      "char": "E"
+      "char": null
     },
     "3,2": {
-      "char": "T"
-    },
-    "3,3": {
-      "char": "R"
-    },
-    "3,4": {
-      "char": "O"
-    },
-    "4,0": {
-      "char": "S",
+      "char": "N",
       "clueIndex": 8
     },
-    "4,1": {
-      "char": "T"
-    },
-    "4,2": {
+    "3,3": {
       "char": "E"
     },
+    "3,4": {
+      "char": "C"
+    },
+    "4,0": {
+      "char": null
+    },
+    "4,1": {
+      "char": null
+    },
+    "4,2": {
+      "char": "S",
+      "clueIndex": 9
+    },
     "4,3": {
-      "char": "M"
+      "char": "R"
     },
     "4,4": {
-      "char": null
+      "char": "I"
     }
   },
   "clues": {
     "across": {
-      "1": "Bring up, as a child",
-      "5": "Southern ball standout",
-      "6": "Like dim sum or sushi",
-      "7": "Throwback style",
-      "8": "Wine glass holder"
+      "5": "Clue for TEEDS",
+      "1": "Clue for GAS",
+      "4": "Clue for EVE",
+      "8": "Clue for NEC",
+      "9": "Clue for SRI"
     },
     "down": {
-      "1": "Fix a frozen screen",
-      "2": "Cream of the crop",
-      "3": "Morning wake-up shocker",
-      "4": "Nevada city of quick partings",
-      "5": "Where patrons order drinks"
+      "3": "Clue for SEENS",
+      "1": "Clue for GET",
+      "2": "Clue for AVE",
+      "6": "Clue for DER",
+      "7": "Clue for SCI"
     }
   }
 }
