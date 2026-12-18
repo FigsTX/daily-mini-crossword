@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "author": "AI Generated",
     "difficulty": "easy",
-    "theme": "Daily Puzzle",
+    "theme": "Grammar and Geography",
     "templateId": "monday",
     "wordTier": 0
   },
@@ -13,15 +13,15 @@
   },
   "grid": {
     "0,0": {
-      "char": "G",
+      "char": "P",
       "clueIndex": 1
     },
     "0,1": {
-      "char": "A",
+      "char": "E",
       "clueIndex": 2
     },
     "0,2": {
-      "char": "S",
+      "char": "T",
       "clueIndex": 3
     },
     "0,3": {
@@ -31,7 +31,7 @@
       "char": null
     },
     "1,0": {
-      "char": "E",
+      "char": "A",
       "clueIndex": 4
     },
     "1,1": {
@@ -47,7 +47,7 @@
       "char": null
     },
     "2,0": {
-      "char": "T",
+      "char": "N",
       "clueIndex": 5
     },
     "2,1": {
@@ -99,18 +99,18 @@
   },
   "clues": {
     "across": {
-      "5": "Clue for TEEDS",
-      "1": "Clue for GAS",
-      "4": "Clue for EVE",
-      "8": "Clue for NEC",
-      "9": "Clue for SRI"
+      "1": "Spoil a furry friend",
+      "4": "City street, briefly",
+      "5": "What hunger and thirst create",
+      "8": "Northeast corner, on a map",
+      "9": "Lanka leader's title"
     },
     "down": {
-      "3": "Clue for SEENS",
-      "1": "Clue for GET",
-      "2": "Clue for AVE",
-      "6": "Clue for DER",
-      "7": "Clue for SCI"
+      "1": "Harsh critic's cookware?",
+      "2": "Holiday season start",
+      "3": "Hard-to-please age group",
+      "6": "German article for a derring-do",
+      "7": "Bio or chem, for short"
     }
   }
 }
