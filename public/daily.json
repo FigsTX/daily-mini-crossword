@@ -1,11 +1,11 @@
 {
   "meta": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "author": "AI Generated",
     "difficulty": "easy",
-    "theme": "Data and Navigation",
-    "templateId": "tuesday",
-    "wordTier": 1
+    "theme": "Corporate Office Life",
+    "templateId": "monday",
+    "wordTier": 0
   },
   "dimensions": {
     "rows": 5,
@@ -13,103 +13,104 @@
   },
   "grid": {
     "0,0": {
-      "char": null
-    },
-    "0,1": {
-      "char": "O",
+      "char": "C",
       "clueIndex": 1
     },
-    "0,2": {
-      "char": "F",
+    "0,1": {
+      "char": "E",
       "clueIndex": 2
     },
-    "0,3": {
-      "char": "F",
+    "0,2": {
+      "char": "O",
       "clueIndex": 3
+    },
+    "0,3": {
+      "char": null
     },
     "0,4": {
       "char": null
     },
     "1,0": {
-      "char": "A",
+      "char": "S",
       "clueIndex": 4
     },
     "1,1": {
-      "char": "T"
-    },
-    "1,2": {
-      "char": "L"
-    },
-    "1,3": {
       "char": "A"
     },
+    "1,2": {
+      "char": "T"
+    },
+    "1,3": {
+      "char": null
+    },
     "1,4": {
-      "char": "S",
-      "clueIndex": 5
+      "char": null
     },
     "2,0": {
       "char": "S",
-      "clueIndex": 6
+      "clueIndex": 5
     },
     "2,1": {
-      "char": "H"
-    },
-    "2,2": {
-      "char": "O"
-    },
-    "2,3": {
-      "char": "R"
-    },
-    "2,4": {
       "char": "T"
     },
-    "3,0": {
-      "char": "N",
+    "2,2": {
+      "char": "A"
+    },
+    "2,3": {
+      "char": "T",
+      "clueIndex": 6
+    },
+    "2,4": {
+      "char": "S",
       "clueIndex": 7
     },
+    "3,0": {
+      "char": null
+    },
     "3,1": {
-      "char": "E"
+      "char": null
     },
     "3,2": {
-      "char": "W"
+      "char": "T",
+      "clueIndex": 8
     },
     "3,3": {
-      "char": "E"
+      "char": "O"
     },
     "3,4": {
-      "char": "R"
+      "char": "E"
     },
     "4,0": {
       "char": null
     },
     "4,1": {
-      "char": "R",
-      "clueIndex": 8
+      "char": null
     },
     "4,2": {
-      "char": "S"
+      "char": "E",
+      "clueIndex": 9
     },
     "4,3": {
-      "char": "S"
+      "char": "P"
     },
     "4,4": {
-      "char": null
+      "char": "A"
     }
   },
   "clues": {
     "across": {
-      "1": "Deactivated, as a switch",
-      "4": "Book with a world view",
-      "6": "Lacking height, or stock",
-      "7": "Freshly minted, like software",
-      "8": "Feed reader format, briefly"
+      "1": "Corner office bigwig, briefly",
+      "4": "Put a little weight down",
+      "5": "Quarterly report numbers",
+      "8": "Pigs-in-blanket extremity?",
+      "9": "Smog-fighting government org."
     },
     "down": {
-      "1": "Alternative option",
-      "2": "Goes with the current",
-      "3": "Taxi costs or dinner menus",
-      "4": "Network prefix for autonomous systems",
-      "5": "Abbreviated street, on maps"
+      "1": "Web page styling language",
+      "2": "Consume the cafeteria lunch",
+      "3": "Rotate, phonetically speaking",
+      "6": "Best in class",
+      "7": "Where a wave is born"
     }
   }
 }
