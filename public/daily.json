@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "author": "AI Generated",
     "difficulty": "easy",
-    "theme": "Corporate Office Life",
+    "theme": "Office Lunch Break",
     "templateId": "monday",
     "wordTier": 0
   },
@@ -13,15 +13,15 @@
   },
   "grid": {
     "0,0": {
-      "char": "C",
+      "char": "E",
       "clueIndex": 1
     },
     "0,1": {
-      "char": "E",
+      "char": "A",
       "clueIndex": 2
     },
     "0,2": {
-      "char": "O",
+      "char": "T",
       "clueIndex": 3
     },
     "0,3": {
@@ -31,14 +31,14 @@
       "char": null
     },
     "1,0": {
-      "char": "S",
+      "char": "P",
       "clueIndex": 4
     },
     "1,1": {
-      "char": "A"
+      "char": "D"
     },
     "1,2": {
-      "char": "T"
+      "char": "A"
     },
     "1,3": {
       "char": null
@@ -47,21 +47,21 @@
       "char": null
     },
     "2,0": {
-      "char": "S",
+      "char": "A",
       "clueIndex": 5
     },
     "2,1": {
-      "char": "T"
+      "char": "S"
     },
     "2,2": {
-      "char": "A"
+      "char": "S"
     },
     "2,3": {
-      "char": "T",
+      "char": "E",
       "clueIndex": 6
     },
     "2,4": {
-      "char": "S",
+      "char": "T",
       "clueIndex": 7
     },
     "3,0": {
@@ -75,7 +75,7 @@
       "clueIndex": 8
     },
     "3,3": {
-      "char": "O"
+      "char": "U"
     },
     "3,4": {
       "char": "E"
@@ -91,7 +91,7 @@
       "clueIndex": 9
     },
     "4,3": {
-      "char": "P"
+      "char": "R"
     },
     "4,4": {
       "char": "A"
@@ -99,18 +99,18 @@
   },
   "clues": {
     "across": {
-      "1": "Corner office bigwig, briefly",
-      "4": "Put a little weight down",
-      "5": "Quarterly report numbers",
-      "8": "Pigs-in-blanket extremity?",
-      "9": "Smog-fighting government org."
+      "1": "Put away some takeout",
+      "4": "Public smooching, briefly",
+      "5": "Valuable company resource",
+      "8": "Day after Monday, for short",
+      "9": "History book chapter"
     },
     "down": {
-      "1": "Web page styling language",
-      "2": "Consume the cafeteria lunch",
-      "3": "Rotate, phonetically speaking",
-      "6": "Best in class",
-      "7": "Where a wave is born"
+      "1": "Smog-fighting government org.",
+      "2": "Commercial interruptions",
+      "3": "Sophisticated palate preference",
+      "6": "Continent using Euros, abbr.",
+      "7": "Hot afternoon pick-me-up"
     }
   }
 }
